@@ -1,0 +1,1 @@
+let i=0;const s=document.querySelectorAll('.slide');function show(k){s.forEach((el,idx)=>el.classList.toggle('active',idx===k));}function next(){i=(i+1)%s.length;show(i);}show(i);setInterval(next,4500);
